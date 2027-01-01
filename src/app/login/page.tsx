@@ -20,7 +20,8 @@ function Form() {
         <button disabled={busy} className={btnPrimary + " w-full"}>{busy ? "Logging in…" : "Login"}</button>
       </form>
       <p className="text-sm text-center mt-5 text-zinc-500">New here? <Link href="/register" className="text-teal-700 font-bold">Create an account</Link></p>
-      <div className="mt-6 bg-zinc-50 border border-zinc-200 rounded-xl p-3 text-xs text-zinc-500">Demo accounts (password <b>Test123</b>): admin@bechedaw.test · buyer@bechedaw.test · seller@bechedaw.test — run <code>npm run seed</code> in <code>app/</code> first.</div>
+
+      {/* <div className="mt-6 bg-zinc-50 border border-zinc-200 rounded-xl p-3 text-xs text-zinc-500">Demo accounts (password <b>Test123</b>): admin@bechedaw.test · buyer@bechedaw.test · seller@bechedaw.test — run <code>npm run seed</code> in <code>app/</code> first.</div> */}
     </div></div>;
 }
 export default function LoginPage() { return <Suspense><Form /></Suspense>; }
