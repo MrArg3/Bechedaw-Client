@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -15,7 +16,8 @@ export default function Navbar() {
   const search = (e: React.FormEvent) => { e.preventDefault(); router.push(`/listings?search=${encodeURIComponent(q)}`); setOpen(false); };
   return <header className="sticky top-0 z-[100] bg-white/95 backdrop-blur border-b border-zinc-200">
     <div className="max-w-7xl mx-auto px-4 flex h-16 items-center gap-4">
-      <Link href="/" className="flex items-center gap-2 shrink-0"><span className="w-9 h-9 rounded-xl bg-teal-700 text-white grid place-items-center font-black text-lg">B</span>
+      <Link href="/" className="flex items-center gap-2 shrink-0">
+        <Image src="/logo.png" alt="Bechedaw logo" width={36} height={36} className="w-9 h-9 rounded-xl object-cover" priority />
         <span className="leading-tight"><span className="font-black text-teal-800 text-lg block">Bechedaw<span className="text-amber-500">.com</span></span><span className="text-[10px] text-zinc-400 -mt-1 block">Community Buy &amp; Sell</span></span></Link>
       <nav className="hidden lg:flex gap-5 text-sm font-medium text-zinc-700 ml-2">{links.map(([t, h]) => <Link key={h} href={h} className="hover:text-teal-700">{t}</Link>)}</nav>
       <form onSubmit={search} className="hidden md:flex flex-1 max-w-md ml-auto">

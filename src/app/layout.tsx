@@ -8,7 +8,14 @@ import Footer from "@/components/Footer";
 import Assistant from "@/components/Assistant";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-export const metadata: Metadata = { title: "Bechedaw.com — Community Buy & Sell Marketplace", description: "Buy and sell pre-loved products with verified sellers, moderated listings and secure payments in Bangladesh." };
+export const metadata: Metadata = {
+  title: "Bechedaw.com — Community Buy & Sell Marketplace",
+  description: "Buy and sell pre-loved products with verified sellers, moderated listings and secure payments in Bangladesh.",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/favicon.png",
+  },
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="en" className={`${geistSans.variable} h-full antialiased`}>
