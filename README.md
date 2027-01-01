@@ -12,7 +12,7 @@ This repository contains the **Next.js frontend application**, integrated with a
 |---|---|
 | 🌍 Live Website | [Bechedaw.com](https://bechedaw-oldmart.vercel.app/) |
 | ⚡ Backend API | [Bechedaw API](https://bechedaw-oldmart-api.vercel.app/) |
-| 💻 Frontend Repository | [GitHub Repository](<repository-url>) |
+| 💻 Backend Repository | [GitHub Repository](https://github.com/MrArg3/Bechedaw-Server) |
 
 ## 🔑 Environment Variables
 
