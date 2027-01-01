@@ -12,8 +12,8 @@ export const metadata: Metadata = {
   title: "Bechedaw.com — Community Buy & Sell Marketplace",
   description: "Buy and sell pre-loved products with verified sellers, moderated listings and secure payments in Bangladesh.",
   icons: {
-    icon: "/favicon.png",
-    apple: "/favicon.png",
+    icon: [{ url: "/favicon.png?v=2", type: "image/png", sizes: "1024x1024" }],
+    apple: [{ url: "/favicon.png?v=2", type: "image/png", sizes: "1024x1024" }],
   },
 };
 
